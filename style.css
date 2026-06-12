@@ -1,0 +1,69 @@
+.comic-relief-regular {
+  font-family: "Comic Relief", system-ui;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.comic-relief-bold {
+  font-family: "Comic Relief", system-ui;
+  font-weight: 700;
+  font-style: normal;
+}
+
+body {
+    font-family: "Comic Relief";
+    background-color: #FFC59F;
+}
+
+a:link {
+    text-decoration: none;
+}
+
+#nav-list { 
+    background-color:#FF9148;
+    list-style-type: none;
+    display: flex;
+    margin: 0;
+    padding: 0;
+    text-decoration: none;
+    height: 50px;
+}
+
+#nav-list li {
+    padding: 5px;
+    text-decoration: none;
+    font-weight: bold;
+}
+.section {
+    display: flex;
+    flex-direction: column;
+    padding: 5px;
+}
+
+h2 {
+    font-weight: bold;
+}
+
+.Who {
+    background-color: #FFF3EB;
+}
+
+footer {
+    background-color: #FF9148;
+    height: 10%;
+}
+
+/* Specific Elements */
+.Who-container {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.Who-container img {
+    width: 300px;
+}
+
+.Who-text{
+    flex: 1;
+}
