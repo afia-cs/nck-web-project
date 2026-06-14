@@ -4,6 +4,7 @@
         <link rel="preconnect" href="https://fonts.googleapis.com">
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
         <link href="https://fonts.googleapis.com/css2?family=Comic+Relief:wght@400;700&display=swap" rel="stylesheet">
+        <link href="https://fonts.googleapis.com/css2?family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&display=swap" rel="stylesheet">
         <link rel="stylesheet" href="style.css">
     </head>
 
@@ -12,9 +13,9 @@
             <div>
                 <nav>
                     <ul id="nav-list">
-                        <li><a href="main.html">Home</a></li>
+                        <li><a href="index.html">Home</a></li>
                         <li><a href="#">About</a></li>
-                        <li><a href="#">Contact Us</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
                         <li><a href="#">Registration</a></li>
                     </ul>
                 </nav>
@@ -23,22 +24,62 @@
     </header>
 
     <body>
-        <section class="Contact-Form">
-            <div>
+        <main>
+
+            <section class="Contact-Form">
                 <h2>Contact Us</h2>
-                <form>
-                    <label for="Customer Name">Name:</label><br>
-                    <input type="text" id="Customer Name" name="Customer Name"><br><br>
+                
+                <div class="flex-contact">
+                    <div class="submit-contact">
+                        <form>
+                            
+                            <div class="flex-name1">
+                                <p class="name-box">
+                                    First Name
+                                </p>
+                                <input type="text"><br>
+            
+                                <p class="name-box">
+                                    Last Name
+                                </p>
+                                <input type="text"><br>
+                            </div>
+
+                            <p class="name-box">
+                                Email Address
+                            </p>
+                            <input type="email"><br>
+                            
+                            <p class="name-box">
+                                Message
+                            </p>
+                            <input type="text" id="Customer Message" name="Customer Message" style="width: 200px; height: 50px"><br><br>
+                            
+                            <input type="submit" value="Submit">
+
+                        </form>
+                    </div>
+
+                    <div class="contact-info">
+                        <h2>Our Information</h2>
+                        <p>Opening hours: 9am-2pm Mon-Fri</p>
+
                     
-                    <label for="Customer Text">Message:</label><br>
-                    <input type="text" id="Customer Message" name="Customer Message"><br><br>
+                        <p class="telephone">+1 868 361-5268</p>
+                        <p class="emailaddr">nckmemorialkids@gmail.com</p>
+                        <p class="location">43 Circular Drive, Clifton Hill, Point Fortin</p>
 
-                    <input type="submit" value="Submit">
-
-                </form>
-
-            </div>
-        </section>
-        
+                        <div>
+                            <img src="C:\Users\Kelsie Simon\Documents\Code-Projects\nck-web-project\Images\picture.png">
+                            <img src="C:\Users\Kelsie Simon\Documents\Code-Projects\nck-web-project\Images\picture.png">
+                            <img src="C:\Users\Kelsie Simon\Documents\Code-Projects\nck-web-project\Images\picture.png">
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
     </body>
+            <footer>
+        <!-- should be the same colour as the header -->
+        </footer>
 </html>

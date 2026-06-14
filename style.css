@@ -10,9 +10,16 @@
   font-style: normal;
 }
 
+main {
+    padding: 0;
+    margin: 0;
+}
+
 body {
     font-family: "Comic Relief";
     background-color: #FFC59F;
+    padding: 0;
+    margin: 0;
 }
 
 p {
@@ -31,13 +38,19 @@ a, a:visited {
 }
 
 #nav-list { 
-    background-color:#FF9148;
+    background-color:#f77c2a;
     list-style-type: none;
     display: flex;
     margin: 0;
     padding: 0;
     text-decoration: none;
-    height: 50px;
+    height: 70px;
+}
+
+#logo-id {
+    width: 120px;
+    height: auto;
+    cursor: pointer;
 }
 
 #nav-list li {
@@ -47,11 +60,16 @@ a, a:visited {
     text-decoration: none;
     font-weight: bold;
     font-size: 20px;
+    display: flex;
+    padding-top: 22px;
 }
+
+
 .section {
     display: flex;
     flex-direction: column;
-    padding: 5px;
+    padding: none;
+    gap: none;
 }
 
 h2 {
@@ -59,11 +77,11 @@ h2 {
 }
 
 .Who {
-    background-color: #FFF3EB;
+    background-color: #fffbf9;
 }
 
 footer {
-    background-color: #FF9148;
+    background-color: #f77c2a;
     height: 10%;
 }
 
@@ -83,18 +101,67 @@ footer {
 }
 
 .About {
-    background-color: #FFF3EB;
+    background-color: #f77c2a;
 }
 .About-container {
     display: flex;
     align-items: center;
     gap: 20px;
+    background-color: #f77c2a;
 }
 
 .About-text {
     padding: 5px;
+    color:#FFF3EB;
 }
 
+/* .about-img {
+    width: 100px;
+} */
+
+.Activities {
+    background-color: #fffbf9;
+}
+.Activities-container {
+    display: flex;
+    align-items: center;
+
+}
+
+.activity-cards {
+    padding: 5px;
+}
+
+.activity-cards {
+    display: flex;
+    list-style-type: none;
+    gap: 20px;
+}
+
+.activity-cards li {
+    font-size: 17px;
+    font-weight: bold;
+    background-color: #f77c2a;
+    border-radius: 20px;
+    justify-content: center;
+    text-align: center;
+    height: 40px;
+    width: 120px;
+    padding: 5px;
+    padding-top: 20px;
+}
+
+.activity-cards li:hover {
+    cursor: pointer;
+}
+
+.Gallery {
+    background-color: #fffbf9;
+}
+
+.Testimonials {
+    background-color: #fffbf9;
+}
 /* Popup Image */
 .overlayBackground {
     display: none;
@@ -131,4 +198,66 @@ footer {
     font-size: 20px;
     cursor: pointer;
     line-height: 1;
+}
+
+button {
+    border: none;
+    border-radius: 20px;
+    padding: 10px;
+    text-align: center;
+    text-decoration: none;
+    cursor: pointer;
+    font-family: "Google Sans";
+    font-weight: bold;
+    font-size: 15px;
+}
+
+/* Doesnt affect submit button */
+.Submit {
+    border: none;
+    border-radius: 20px;
+    padding: 10px;
+    text-align: center;
+    text-decoration: none;
+    cursor: pointer;
+    font-family: "Google Sans";
+    font-weight: bold;
+    font-size: 15px;
+}
+/* Contact Page */
+.flex-contact {
+    display: flex;
+    gap: 5px;
+    justify-content: center;
+}
+
+.flex-name1 {
+    display: flex;
+}
+
+/* .name-box {
+    padding: 10px;
+} */
+
+.contact-info {
+    background-color: #FFF3EB;
+    padding: 20px;
+    border-radius: 20px;
+    width: 40%;
+}
+
+.submit-contact {
+    background-color: #FFF3EB;
+    padding: 20px;
+    border-radius: 20px;
+    width: 40%;
+}
+
+input {
+    border-radius: 5px;
+    border: none;
+}
+
+.submit-contact {
+    font-family: "Google Sans";
 }
