@@ -1,88 +1,118 @@
+<!DOCTYPE html>
 <html lang="en">
-    <head>
-        <title>NCK Kindergarten</title>
-        <link rel="icon" type="image/x-icon" href="https://res.cloudinary.com/dgfa0icob/image/upload/v1781457327/favicon_p7rvrz.ico"
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Contact | NCK Memorial Kindergarten</title>
+    <meta name="description" content="Contact NCK Memorial Kindergarten in Clifton Hill, Point Fortin. Opening hours, phone, email and a message form.">
+    <meta name="theme-color" content="#f77c2a">
 
-        <link rel="preconnect" href="https://fonts.googleapis.com">
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-        <link href="https://fonts.googleapis.com/css2?family=Comic+Relief:wght@400;700&display=swap" rel="stylesheet">
-        <link href="https://fonts.googleapis.com/css2?family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&display=swap" rel="stylesheet">
-        <link rel="stylesheet" href="style.css">
-    </head>
+    <link rel="icon" type="image/x-icon" href="Images/favicon.ico">
+    <link rel="icon" type="image/png" sizes="32x32" href="Images/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="Images/favicon-16x16.png">
+    <link rel="apple-touch-icon" href="Images/apple-touch-icon.png">
+    <link rel="manifest" href="Images/site.webmanifest">
 
-    <header>
-        <section class="navbar">
-            <div>
-                <nav>
-                    <ul id="nav-list">
-                        <li><a href="index.html">Home</a></li>
-                        <li><a href="#">About</a></li>
-                        <li><a href="contact.html">Contact Us</a></li>
-                        <li><a href="#">Registration</a></li>
-                    </ul>
-                </nav>
-            </div>
-        </section>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Comic+Relief:wght@400;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header">
+        <div class="container">
+            <a class="logo" href="index.html">
+                <img src="https://res.cloudinary.com/dgfa0icob/image/upload/v1781455167/NCK_Logo-removebg-preview_qiknl5.png" alt="NCK Memorial Kindergarten logo" height="56">
+            </a>
+            <nav aria-label="Main">
+                <ul class="nav-list">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html" aria-current="page">Contact Us</a></li>
+                    <li><a href="registration.html">Registration</a></li>
+                </ul>
+            </nav>
+        </div>
     </header>
 
-    <body>
-        <main>
+    <main id="main">
 
-            <section class="Contact-Form">
-                <h2>Contact Us</h2>
-                
-                <div class="flex-contact">
-                    <div class="submit-contact">
-                        <form>
-                            
-                            <div class="flex-name1">
-                                <p class="name-box">
-                                    First Name
-                                </p>
-                                <input type="text"><br>
-            
-                                <p class="name-box">
-                                    Last Name
-                                </p>
-                                <input type="text"><br>
+        <section class="page-title">
+            <div class="container">
+                <h1>Contact us</h1>
+                <p>Send us a message, call, or stop by. We would love to hear from you.</p>
+            </div>
+        </section>
+
+        <section class="section section--paper wavy">
+            <div class="container contact-grid">
+
+                <div class="panel">
+                    <h2>Send a message</h2>
+                    <!--
+                        This opens the visitor's email app. For a form that sends
+                        straight to your inbox, swap the action for a form service
+                        such as Formspree and remove enctype.
+                    -->
+                    <form action="mailto:nckmemorialkids@gmail.com" method="post" enctype="text/plain">
+                        <div class="field-row">
+                            <div class="field">
+                                <label for="first-name">First name</label>
+                                <input type="text" id="first-name" name="First name" autocomplete="given-name" required>
                             </div>
-
-                            <p class="name-box">
-                                Email Address
-                            </p>
-                            <input type="email"><br>
-                            
-                            <p class="name-box">
-                                Message
-                            </p>
-                            <input type="text" id="Customer Message" name="Customer Message" style="width: 200px; height: 50px"><br><br>
-                            
-                            <input type="submit" value="Submit">
-
-                        </form>
-                    </div>
-
-                    <div class="contact-info">
-                        <h2>Our Information</h2>
-                        <p>Opening hours: 9am-2pm Mon-Fri</p>
-
-                    
-                        <p class="telephone">+1 868 361-5268</p>
-                        <p class="emailaddr">nckmemorialkids@gmail.com</p>
-                        <p class="location">43 Circular Drive, Clifton Hill, Point Fortin</p>
-
-                        <div>
-                            <img src="C:\Users\Kelsie Simon\Documents\Code-Projects\nck-web-project\Images\picture.png">
-                            <img src="C:\Users\Kelsie Simon\Documents\Code-Projects\nck-web-project\Images\picture.png">
-                            <img src="C:\Users\Kelsie Simon\Documents\Code-Projects\nck-web-project\Images\picture.png">
+                            <div class="field">
+                                <label for="last-name">Last name</label>
+                                <input type="text" id="last-name" name="Last name" autocomplete="family-name" required>
+                            </div>
                         </div>
-                    </div>
+                        <div class="field">
+                            <label for="email">Email address</label>
+                            <input type="email" id="email" name="Email" autocomplete="email" required>
+                        </div>
+                        <div class="field">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="Message" required></textarea>
+                        </div>
+                        <button class="button" type="submit">Send message</button>
+                    </form>
                 </div>
-            </section>
-        </main>
-    </body>
-    <br>
-            <footer>
-        <!-- should be the same colour as the header -->
-        </footer>
+
+                <div class="panel panel--info">
+                    <h2>Visit us</h2>
+                    <ul class="info-list">
+                        <li><strong>Opening hours</strong>Mon&ndash;Fri, 9am&ndash;2pm</li>
+                        <li><strong>Phone</strong><a href="tel:+18683615268">+1 868 361-5268</a></li>
+                        <li><strong>Email</strong><a href="mailto:nckmemorialkids@gmail.com">nckmemorialkids@gmail.com</a></li>
+                        <li><strong>Address</strong>43 Circular Drive, Clifton Hill, Point Fortin</li>
+                    </ul>
+                    <a class="button button--light" href="https://www.google.com/maps/search/?api=1&amp;query=43+Circular+Drive+Clifton+Hill+Point+Fortin+Trinidad" target="_blank" rel="noopener">Get directions</a>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="site-footer wavy">
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <h3>NCK Memorial Kindergarten</h3>
+                    <p>43 Circular Drive, Clifton Hill, Point Fortin</p>
+                    <p>Mon&ndash;Fri, 9am&ndash;2pm</p>
+                </div>
+                <div>
+                    <h3>Get in touch</h3>
+                    <p><a href="tel:+18683615268">+1 868 361-5268</a></p>
+                    <p><a href="mailto:nckmemorialkids@gmail.com">nckmemorialkids@gmail.com</a></p>
+                </div>
+            </div>
+            <p class="copyright">&copy; 2026 NCK Memorial Kindergarten</p>
+        </div>
+    </footer>
+
+</body>
 </html>

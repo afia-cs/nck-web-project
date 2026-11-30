@@ -1,17 +1,37 @@
-document.addEventListener("DOMContentLoaded", function() {
-    const overlay = document.getElementById("imageOverlay");
-    const closeButton = document.getElementById("closePopupbutton");
+// Registration popup: shows once per visitor, then stays closed.
+(function () {
+    var overlay = document.getElementById("imagePopup");
+    var closeButton = document.getElementById("closePopupButton");
+    if (!overlay || !closeButton) return;
 
-    // check if user has already seen popup
-    if (!localStorage.getItem("popupShown")) {
-        overlay.style.display = "flex";
+    var KEY = "popupShown";
 
+    // Some browsers block localStorage (private mode); fail quietly.
+    function alreadySeen() {
+        try { return localStorage.getItem(KEY) === "true"; } catch (e) { return false; }
     }
 
-    closeButton.addEventListener("click", function() {
-        overlay.style.display = "none";
+    function openPopup() {
+        overlay.hidden = false;
+        closeButton.focus();
+    }
 
-        //ensure popup wont happen again
-        localStorage.setItem("popupShown", "true");
+    function closePopup() {
+        overlay.hidden = true;
+        try { localStorage.setItem(KEY, "true"); } catch (e) {}
+    }
+
+    if (!alreadySeen()) openPopup();
+
+    closeButton.addEventListener("click", closePopup);
+
+    // Click outside the card to close
+    overlay.addEventListener("click", function (event) {
+        if (event.target === overlay) closePopup();
     });
-});
+
+    // Escape to close
+    document.addEventListener("keydown", function (event) {
+        if (event.key === "Escape" && !overlay.hidden) closePopup();
+    });
+})();
