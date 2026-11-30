@@ -346,6 +346,8 @@ textarea { min-height: 140px; resize: vertical; }
     margin-inline: auto;
 }
 
+.popup-cta { text-align: center; margin: 14px 0 4px; max-width: none; }
+
 .close-button {
     position: absolute;
     top: -16px;
